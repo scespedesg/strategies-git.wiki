@@ -1,7 +1,5 @@
 # Commands to start a repository with Git
 
-## Config your user in Git
-
 _For config your email:_ `git config --global user.email "your@email.com"`
 
 _For config your name:_ `git config --global user.name "your name"`
